@@ -1,6 +1,25 @@
 {
  "runs": [
   {
+   "at": "2026-11-30T17:01:57+05:00",
+   "state": "after_close",
+   "as_of": "2026-11-30",
+   "new_alerts": 1,
+   "fetch_failed": 0,
+   "log": [
+    "17:01:57  run started Monday 2026-11-30 17:01 PKT; market state: after_close",
+    "17:10:26  prices updated for 313 stocks, 0 failed",
+    "17:10:28  plans from the 2026-11-30 close are for the session opening Tue 01 Dec 09:15",
+    "17:10:28  NEW ALERT GOC washout: Limit buy at Rs 177.91",
+    "17:10:28  checked 307 KMI stocks as of 2026-11-30: {'no_setup': 240, 'fading': 42, 'running': 19, 'in_plan': 5, 'buy_plan': 1}",
+    "17:10:28  washout: 4 stocks miss exactly one check: MACTER, PIM, STML, SZTM",
+    "17:10:28  trend_hold: 69 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CNERGY",
+    "17:10:31  Firebase: 4 phones registered for alerts",
+    "17:10:31  Firebase push sent to 4 phones: GOC: Washout dip in a hot stock",
+    "17:10:39  dividend calendar: 14 meetings, 0 book closures ahead, 72 recent payouts"
+   ]
+  },
+  {
    "at": "2026-11-28T02:02:11+05:00",
    "state": "weekend",
    "as_of": "2026-11-26",
@@ -542,24 +561,6 @@
     "18:18:28  washout: 6 stocks miss exactly one check: ATRL, FIL, NRL, SELECT, SINDM, SYM",
     "18:18:28  trend_hold: 46 stocks miss exactly one check: ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DADX, DCR, DFSM, DNCC",
     "18:18:40  dividend calendar: 16 meetings, 5 book closures ahead, 89 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-09T08:14:51+05:00",
-   "state": "before_final",
-   "as_of": "2026-11-06",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "08:14:51  run started Monday 2026-11-09 08:14 PKT; market state: before_final",
-    "08:14:51  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "08:27:09  1 fetches failed; retrying them in 2 minutes",
-    "08:29:16  prices updated for 313 stocks, 0 failed",
-    "08:29:20  plans from the 2026-11-06 close are for the session opening Mon 09 Nov 09:15",
-    "08:29:20  checked 307 KMI stocks as of 2026-11-06: {'no_setup': 175, 'fading': 101, 'running': 23, 'in_plan': 7, 'buy_plan': 1}",
-    "08:29:20  washout: 6 stocks miss exactly one check: ATRL, FIL, NRL, SELECT, SINDM, SYM",
-    "08:29:20  trend_hold: 46 stocks miss exactly one check: ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DADX, DCR, DFSM, DNCC",
-    "08:29:32  dividend calendar: 16 meetings, 5 book closures ahead, 89 recent payouts"
    ]
   }
  ]
