@@ -1,6 +1,32 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T00:42:27+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-01",
+   "new_alerts": 4,
+   "fetch_failed": 0,
+   "log": [
+    "00:42:27  run started Wednesday 2026-12-02 00:42 PKT; market state: before_final",
+    "00:42:27  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "00:55:24  prices updated for 313 stocks, 0 failed",
+    "00:55:26  plans from the 2026-12-01 close are for the session opening Wed 02 Dec 09:15",
+    "00:55:26  NEW ALERT FEM trend_hold: Buy at the opening price",
+    "00:55:26  NEW ALERT ICCI trend_hold: Buy at the opening price",
+    "00:55:26  NEW ALERT OML washout: Limit buy at Rs 100.20",
+    "00:55:26  NEW ALERT STML washout: Limit buy at Rs 52.11",
+    "00:55:26  checked 307 KMI stocks as of 2026-12-01: {'no_setup': 237, 'fading': 46, 'running': 18, 'buy_plan': 4, 'in_plan': 2}",
+    "00:55:26  washout: 3 stocks miss exactly one check: MACTER, PIM, SZTM",
+    "00:55:26  trend_hold: 68 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CFL",
+    "00:55:29  Firebase: 4 phones registered for alerts",
+    "00:55:30  Firebase push sent to 4 phones: FEM: Trend hold (weeks)",
+    "00:55:31  Firebase push sent to 4 phones: ICCI: Trend hold (weeks)",
+    "00:55:32  Firebase push sent to 4 phones: OML: Washout dip in a hot stock",
+    "00:55:33  Firebase push sent to 4 phones: STML: Washout dip in a hot stock",
+    "00:55:43  dividend calendar: 14 meetings, 0 book closures ahead, 70 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-01T06:46:36+05:00",
    "state": "before_final",
    "as_of": "2026-11-30",
@@ -543,24 +569,6 @@
     "18:10:25  Firebase: 4 phones registered for alerts",
     "18:10:26  Firebase push sent to 4 phones: GOC: Trend hold (weeks)",
     "18:10:37  dividend calendar: 16 meetings, 4 book closures ahead, 89 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-10T08:13:22+05:00",
-   "state": "before_final",
-   "as_of": "2026-11-06",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "08:13:22  run started Tuesday 2026-11-10 08:13 PKT; market state: before_final",
-    "08:13:22  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "08:25:39  2 fetches failed; retrying them in 2 minutes",
-    "08:27:49  prices updated for 313 stocks, 0 failed",
-    "08:27:51  no new alerts: the last final candle is 2026-11-06 and the next session opened at Mon 09 Nov 09:15; today's candle isn't final until after the close",
-    "08:27:51  checked 307 KMI stocks as of 2026-11-06: {'no_setup': 175, 'fading': 101, 'running': 23, 'in_plan': 7, 'buy_plan': 1}",
-    "08:27:51  washout: 6 stocks miss exactly one check: ATRL, FIL, NRL, SELECT, SINDM, SYM",
-    "08:27:51  trend_hold: 46 stocks miss exactly one check: ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DADX, DCR, DFSM, DNCC",
-    "08:28:03  dividend calendar: 16 meetings, 4 book closures ahead, 89 recent payouts"
    ]
   }
  ]
