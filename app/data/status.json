@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T15:41:00+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-01",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "15:41:00  run started Wednesday 2026-12-02 15:41 PKT; market state: before_final",
+    "15:41:00  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "15:51:41  prices updated for 313 stocks, 0 failed",
+    "15:51:45  no new alerts: the last final candle is 2026-12-01 and the next session opened at Wed 02 Dec 09:15; today's candle isn't final until after the close",
+    "15:51:45  checked 307 KMI stocks as of 2026-12-01: {'no_setup': 237, 'fading': 46, 'running': 18, 'buy_plan': 4, 'in_plan': 2}",
+    "15:51:45  washout: 3 stocks miss exactly one check: MACTER, PIM, SZTM",
+    "15:51:45  trend_hold: 68 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CFL",
+    "15:51:56  dividend calendar: 15 meetings, 0 book closures ahead, 70 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-02T00:42:27+05:00",
    "state": "before_final",
    "as_of": "2026-12-01",
@@ -550,25 +567,6 @@
     "08:31:25  washout: 6 stocks miss exactly one check: ATRL, DYNO, FIL, NRL, SINDM, SYM",
     "08:31:25  trend_hold: 57 stocks miss exactly one check: ABOT, ACPL, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DAAG, DADX",
     "08:31:36  dividend calendar: 16 meetings, 3 book closures ahead, 89 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-10T17:57:40+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-10",
-   "new_alerts": 1,
-   "fetch_failed": 0,
-   "log": [
-    "17:57:40  run started Tuesday 2026-11-10 17:57 PKT; market state: after_close",
-    "18:10:19  prices updated for 313 stocks, 0 failed",
-    "18:10:23  plans from the 2026-11-10 close are for the session opening Wed 11 Nov 09:15",
-    "18:10:23  NEW ALERT GOC trend_hold: Buy at the opening price",
-    "18:10:23  checked 307 KMI stocks as of 2026-11-10: {'no_setup': 172, 'fading': 71, 'running': 58, 'in_plan': 5, 'buy_plan': 1}",
-    "18:10:23  washout: 6 stocks miss exactly one check: ATRL, DYNO, FIL, NRL, SINDM, SYM",
-    "18:10:23  trend_hold: 57 stocks miss exactly one check: ABOT, ACPL, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DAAG, DADX",
-    "18:10:25  Firebase: 4 phones registered for alerts",
-    "18:10:26  Firebase push sent to 4 phones: GOC: Trend hold (weeks)",
-    "18:10:37  dividend calendar: 16 meetings, 4 book closures ahead, 89 recent payouts"
    ]
   }
  ]
