@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "at": "2026-12-05T01:40:16+05:00",
+   "state": "weekend",
+   "as_of": "2026-12-03",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "01:40:16  run started Saturday 2026-12-05 01:40 PKT; market state: weekend",
+    "01:40:16  weekend: PSX is closed, nothing new to fetch",
+    "01:40:20  no new alerts: the last final candle is 2026-12-03 and the next session opened at Fri 04 Dec 09:15; no candle for today: PSX holiday, or data not published yet",
+    "01:40:20  checked 307 KMI stocks as of 2026-12-03: {'no_setup': 242, 'fading': 47, 'running': 13, 'in_plan': 4, 'buy_plan': 1}",
+    "01:40:20  washout: 4 stocks miss exactly one check: LEUL, MACTER, PIM, SITC",
+    "01:40:20  trend_hold: 71 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CHAS, CNERGY"
+   ]
+  },
+  {
    "at": "2026-12-04T08:26:27+05:00",
    "state": "before_final",
    "as_of": "2026-12-03",
@@ -550,23 +565,6 @@
     "08:28:15  washout: 2 stocks miss exactly one check: DYNO, FIL",
     "08:28:15  trend_hold: 55 stocks miss exactly one check: ACPL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BPL, BUXL, CNERGY, DAAG, DADX",
     "08:28:28  dividend calendar: 16 meetings, 2 book closures ahead, 89 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-12T18:02:45+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-12",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "18:02:45  run started Thursday 2026-11-12 18:02 PKT; market state: after_close",
-    "18:14:33  1 fetches failed; retrying them in 2 minutes",
-    "18:16:42  prices updated for 313 stocks, 0 failed",
-    "18:16:43  plans from the 2026-11-12 close are for the session opening Fri 13 Nov 09:15",
-    "18:16:43  checked 307 KMI stocks as of 2026-11-12: {'no_setup': 199, 'fading': 72, 'running': 32, 'in_plan': 4}",
-    "18:16:43  washout: 2 stocks miss exactly one check: DYNO, FIL",
-    "18:16:43  trend_hold: 55 stocks miss exactly one check: ACPL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BPL, BUXL, CNERGY, DAAG, DADX",
-    "18:16:56  dividend calendar: 16 meetings, 2 book closures ahead, 90 recent payouts"
    ]
   }
  ]
