@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-04T08:26:27+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-03",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "08:26:27  run started Friday 2026-12-04 08:26 PKT; market state: before_final",
+    "08:26:27  before 17:00: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "08:36:11  prices updated for 313 stocks, 0 failed",
+    "08:36:14  plans from the 2026-12-03 close are for the session opening Fri 04 Dec 09:15",
+    "08:36:15  checked 307 KMI stocks as of 2026-12-03: {'no_setup': 242, 'fading': 47, 'running': 13, 'in_plan': 4, 'buy_plan': 1}",
+    "08:36:15  washout: 4 stocks miss exactly one check: LEUL, MACTER, PIM, SITC",
+    "08:36:15  trend_hold: 71 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CHAS, CNERGY",
+    "08:36:24  dividend calendar: 15 meetings, 0 book closures ahead, 68 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-03T19:57:47+05:00",
    "state": "after_close",
    "as_of": "2026-12-03",
@@ -550,25 +567,6 @@
     "18:16:43  washout: 2 stocks miss exactly one check: DYNO, FIL",
     "18:16:43  trend_hold: 55 stocks miss exactly one check: ACPL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BPL, BUXL, CNERGY, DAAG, DADX",
     "18:16:56  dividend calendar: 16 meetings, 2 book closures ahead, 90 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-12T08:16:51+05:00",
-   "state": "before_final",
-   "as_of": "2026-11-11",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "08:16:51  run started Thursday 2026-11-12 08:16 PKT; market state: before_final",
-    "08:16:51  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "08:29:22  1 fetches failed; retrying them in 2 minutes",
-    "08:31:28  prices updated for 313 stocks, 0 failed",
-    "08:37:00  dividend payout list refreshed",
-    "08:37:02  plans from the 2026-11-11 close are for the session opening Thu 12 Nov 09:15",
-    "08:37:02  checked 307 KMI stocks as of 2026-11-11: {'no_setup': 184, 'fading': 68, 'running': 51, 'in_plan': 4}",
-    "08:37:02  washout: 4 stocks miss exactly one check: DYNO, FIL, MACFL, SINDM",
-    "08:37:02  trend_hold: 56 stocks miss exactly one check: ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CNERGY, DAAG, DADX, DCR",
-    "08:37:13  dividend calendar: 16 meetings, 2 book closures ahead, 90 recent payouts"
    ]
   }
  ]
