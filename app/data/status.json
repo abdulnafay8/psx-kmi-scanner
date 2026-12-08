@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T18:32:35+05:00",
+   "state": "after_close",
+   "as_of": "2026-12-08",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "18:32:35  run started Tuesday 2026-12-08 18:32 PKT; market state: after_close",
+    "18:45:05  prices updated for 313 stocks, 0 failed",
+    "18:45:07  plans from the 2026-12-08 close are for the session opening Wed 09 Dec 09:15",
+    "18:45:07  checked 307 KMI stocks as of 2026-12-08: {'no_setup': 195, 'fading': 97, 'running': 11, 'in_plan': 2, 'buy_plan': 2}",
+    "18:45:07  washout: 4 stocks miss exactly one check: LEUL, PIM, STML, SZTM",
+    "18:45:07  trend_hold: 72 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CHAS",
+    "18:45:19  dividend calendar: 16 meetings, 0 book closures ahead, 56 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-08T06:48:03+05:00",
    "state": "before_final",
    "as_of": "2026-12-07",
@@ -541,24 +557,6 @@
     "20:16:34  Firebase push sent to 4 phones: LEUL: Trend hold (weeks)",
     "20:16:35  Firebase push sent to 4 phones: OTSU: Trend hold (weeks)",
     "20:16:47  dividend calendar: 17 meetings, 2 book closures ahead, 89 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-16T08:33:29+05:00",
-   "state": "before_final",
-   "as_of": "2026-11-13",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "08:33:29  run started Monday 2026-11-16 08:33 PKT; market state: before_final",
-    "08:33:29  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "08:44:50  1 fetches failed; retrying them in 2 minutes",
-    "08:46:58  prices updated for 313 stocks, 0 failed",
-    "08:47:00  plans from the 2026-11-13 close are for the session opening Mon 16 Nov 09:15",
-    "08:47:00  checked 307 KMI stocks as of 2026-11-13: {'no_setup': 219, 'fading': 55, 'running': 25, 'in_plan': 5, 'buy_plan': 3}",
-    "08:47:00  washout: 0 stocks miss exactly one check: ",
-    "08:47:00  trend_hold: 51 stocks miss exactly one check: ACPL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BUXL, CFL, CNERGY, DAAG, DADX",
-    "08:47:12  dividend calendar: 17 meetings, 2 book closures ahead, 89 recent payouts"
    ]
   }
  ]
