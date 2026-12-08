@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T04:27:57+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-08",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "04:27:57  run started Wednesday 2026-12-09 04:27 PKT; market state: before_final",
+    "04:27:57  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "04:37:34  prices updated for 313 stocks, 0 failed",
+    "04:37:38  plans from the 2026-12-08 close are for the session opening Wed 09 Dec 09:15",
+    "04:37:38  checked 307 KMI stocks as of 2026-12-08: {'no_setup': 195, 'fading': 97, 'running': 11, 'in_plan': 2, 'buy_plan': 2}",
+    "04:37:38  washout: 4 stocks miss exactly one check: LEUL, PIM, STML, SZTM",
+    "04:37:38  trend_hold: 72 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CHAS",
+    "04:37:47  dividend calendar: 16 meetings, 0 book closures ahead, 55 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-08T18:32:35+05:00",
    "state": "after_close",
    "as_of": "2026-12-08",
@@ -533,30 +550,6 @@
     "08:27:44  washout: 2 stocks miss exactly one check: FANM, KPUS",
     "08:27:44  trend_hold: 57 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BUXL, CHAS, CNERGY, DAAG",
     "08:27:55  dividend calendar: 16 meetings, 2 book closures ahead, 84 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-16T19:59:59+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-16",
-   "new_alerts": 3,
-   "fetch_failed": 0,
-   "log": [
-    "19:59:59  run started Monday 2026-11-16 19:59 PKT; market state: after_close",
-    "20:14:16  1 fetches failed; retrying them in 2 minutes",
-    "20:16:23  prices updated for 313 stocks, 0 failed",
-    "20:16:27  plans from the 2026-11-16 close are for the session opening Tue 17 Nov 09:15",
-    "20:16:27  NEW ALERT DNCC trend_hold: Buy at the opening price",
-    "20:16:27  NEW ALERT LEUL trend_hold: Buy at the opening price",
-    "20:16:27  NEW ALERT OTSU trend_hold: Buy at the opening price",
-    "20:16:27  checked 307 KMI stocks as of 2026-11-16: {'no_setup': 213, 'fading': 48, 'running': 40, 'in_plan': 3, 'buy_plan': 3}",
-    "20:16:27  washout: 2 stocks miss exactly one check: FANM, KPUS",
-    "20:16:27  trend_hold: 57 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BUXL, CHAS, CNERGY, DAAG",
-    "20:16:30  Firebase: 6 phones registered for alerts",
-    "20:16:33  Firebase push sent to 4 phones: DNCC: Trend hold (weeks) (2 dead phone codes removed)",
-    "20:16:34  Firebase push sent to 4 phones: LEUL: Trend hold (weeks)",
-    "20:16:35  Firebase push sent to 4 phones: OTSU: Trend hold (weeks)",
-    "20:16:47  dividend calendar: 17 meetings, 2 book closures ahead, 89 recent payouts"
    ]
   }
  ]
