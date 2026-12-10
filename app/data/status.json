@@ -1,6 +1,25 @@
 {
  "runs": [
   {
+   "at": "2026-12-10T22:12:23+05:00",
+   "state": "after_close",
+   "as_of": "2026-12-10",
+   "new_alerts": 1,
+   "fetch_failed": 0,
+   "log": [
+    "22:12:23  run started Thursday 2026-12-10 22:12 PKT; market state: after_close",
+    "22:25:04  prices updated for 313 stocks, 0 failed",
+    "22:25:07  plans from the 2026-12-10 close are for the session opening Fri 11 Dec 09:15",
+    "22:25:08  NEW ALERT COLG trend_hold: Buy at the opening price",
+    "22:25:08  checked 307 KMI stocks as of 2026-12-10: {'no_setup': 167, 'fading': 125, 'running': 12, 'in_plan': 2, 'buy_plan': 1}",
+    "22:25:08  washout: 4 stocks miss exactly one check: DNCC, OML, PIM, SZTM",
+    "22:25:08  trend_hold: 75 stocks miss exactly one check: ABOT, AGTL, ARCTM, ASL, ATRL, BERG, BFMOD, BPL, BUXL, CFL, CHAS, CNERGY",
+    "22:25:09  Firebase: 4 phones registered for alerts",
+    "22:25:10  Firebase push sent to 4 phones: COLG: Trend hold (weeks)",
+    "22:25:19  dividend calendar: 19 meetings, 0 book closures ahead, 52 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-10T07:51:10+05:00",
    "state": "before_final",
    "as_of": "2026-12-09",
@@ -540,23 +559,6 @@
     "18:22:04  Firebase push sent to 3 phones: KSBP: Trend hold (weeks) (5 dead phone codes removed)",
     "18:22:04  Firebase push sent to 3 phones: SINDM: Washout dip in a hot stock",
     "18:22:19  dividend calendar: 17 meetings, 2 book closures ahead, 84 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-18T08:19:56+05:00",
-   "state": "before_final",
-   "as_of": "2026-11-17",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "08:19:56  run started Wednesday 2026-11-18 08:19 PKT; market state: before_final",
-    "08:19:56  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "08:31:58  prices updated for 313 stocks, 0 failed",
-    "08:32:01  plans from the 2026-11-17 close are for the session opening Wed 18 Nov 09:15",
-    "08:32:01  checked 307 KMI stocks as of 2026-11-17: {'no_setup': 228, 'fading': 53, 'running': 21, 'in_plan': 5}",
-    "08:32:01  washout: 2 stocks miss exactly one check: KPUS, SINDM",
-    "08:32:01  trend_hold: 53 stocks miss exactly one check: AGTL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BUXL, CHAS, CNERGY, DAAG, DADX",
-    "08:32:11  dividend calendar: 17 meetings, 2 book closures ahead, 84 recent payouts"
    ]
   }
  ]
