@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T10:44:56+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-10",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "10:44:56  run started Friday 2026-12-11 10:44 PKT; market state: before_final",
+    "10:44:56  before 17:00: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "10:56:29  prices updated for 313 stocks, 0 failed",
+    "10:56:32  no new alerts: the last final candle is 2026-12-10 and the next session opened at Fri 11 Dec 09:15; today's candle isn't final until after the close",
+    "10:56:32  checked 307 KMI stocks as of 2026-12-10: {'no_setup': 167, 'fading': 125, 'running': 12, 'in_plan': 2, 'buy_plan': 1}",
+    "10:56:32  washout: 4 stocks miss exactly one check: DNCC, OML, PIM, SZTM",
+    "10:56:32  trend_hold: 75 stocks miss exactly one check: ABOT, AGTL, ARCTM, ASL, ATRL, BERG, BFMOD, BPL, BUXL, CFL, CHAS, CNERGY",
+    "10:56:41  dividend calendar: 19 meetings, 0 book closures ahead, 49 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-10T22:12:23+05:00",
    "state": "after_close",
    "as_of": "2026-12-10",
@@ -538,27 +555,6 @@
     "08:37:37  washout: 2 stocks miss exactly one check: KPUS, PIM",
     "08:37:37  trend_hold: 56 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BPL, BUXL, CHAS, CNERGY",
     "08:37:48  dividend calendar: 18 meetings, 1 book closures ahead, 85 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-18T18:05:48+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-18",
-   "new_alerts": 2,
-   "fetch_failed": 0,
-   "log": [
-    "18:05:48  run started Wednesday 2026-11-18 18:05 PKT; market state: after_close",
-    "18:21:49  prices updated for 313 stocks, 0 failed",
-    "18:21:52  plans from the 2026-11-18 close are for the session opening Thu 19 Nov 09:15",
-    "18:21:53  NEW ALERT KSBP trend_hold: Buy at the opening price",
-    "18:21:53  NEW ALERT SINDM washout: Limit buy at Rs 63.41",
-    "18:21:53  checked 307 KMI stocks as of 2026-11-18: {'no_setup': 224, 'fading': 58, 'running': 20, 'in_plan': 3, 'buy_plan': 2}",
-    "18:21:53  washout: 2 stocks miss exactly one check: KPUS, PIM",
-    "18:21:53  trend_hold: 56 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BAFS, BERG, BPL, BUXL, CHAS, CNERGY",
-    "18:21:55  Firebase: 8 phones registered for alerts",
-    "18:22:04  Firebase push sent to 3 phones: KSBP: Trend hold (weeks) (5 dead phone codes removed)",
-    "18:22:04  Firebase push sent to 3 phones: SINDM: Washout dip in a hot stock",
-    "18:22:19  dividend calendar: 17 meetings, 2 book closures ahead, 84 recent payouts"
    ]
   }
  ]
