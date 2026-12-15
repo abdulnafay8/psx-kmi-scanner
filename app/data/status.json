@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-15T14:58:10+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-14",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "14:58:10  run started Tuesday 2026-12-15 14:58 PKT; market state: before_final",
+    "14:58:10  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "15:12:19  prices updated for 313 stocks, 0 failed",
+    "15:12:21  no new alerts: the last final candle is 2026-12-14 and the next session opened at Tue 15 Dec 09:15; today's candle isn't final until after the close",
+    "15:12:21  checked 307 KMI stocks as of 2026-12-14: {'fading': 143, 'no_setup': 143, 'running': 16, 'in_plan': 3, 'buy_plan': 2}",
+    "15:12:21  washout: 4 stocks miss exactly one check: DNCC, FPRM, GOC, SZTM",
+    "15:12:21  trend_hold: 70 stocks miss exactly one check: ADAMS, ASL, ATRL, BCL, BERG, BFMOD, BPL, BUXL, CHAS, CNERGY, DAAG, DCR",
+    "15:12:30  dividend calendar: 19 meetings, 0 book closures ahead, 18 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-14T22:49:54+05:00",
    "state": "after_close",
    "as_of": "2026-12-14",
@@ -541,23 +558,6 @@
     "16:10:09  washout: 2 stocks miss exactly one check: MACTER, OML",
     "16:10:09  trend_hold: 61 stocks miss exactly one check: ABOT, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DAAG, DADX, DCR",
     "16:10:16  dividend calendar: 19 meetings, 0 book closures ahead, 83 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-20T18:04:22+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-20",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "18:04:22  run started Friday 2026-11-20 18:04 PKT; market state: after_close",
-    "18:16:36  1 fetches failed; retrying them in 2 minutes",
-    "18:18:43  prices updated for 313 stocks, 0 failed",
-    "18:18:46  plans from the 2026-11-20 close are for the session opening Mon 23 Nov 09:15",
-    "18:18:46  checked 307 KMI stocks as of 2026-11-20: {'no_setup': 228, 'fading': 54, 'running': 23, 'in_plan': 2}",
-    "18:18:46  washout: 2 stocks miss exactly one check: MACTER, OML",
-    "18:18:46  trend_hold: 61 stocks miss exactly one check: ABOT, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, DAAG, DADX, DCR",
-    "18:18:58  dividend calendar: 19 meetings, 0 book closures ahead, 85 recent payouts"
    ]
   }
  ]
