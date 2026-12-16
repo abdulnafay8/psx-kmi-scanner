@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-17T01:58:45+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-16",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "01:58:45  run started Thursday 2026-12-17 01:58 PKT; market state: before_final",
+    "01:58:45  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "02:10:15  prices updated for 313 stocks, 0 failed",
+    "02:10:18  plans from the 2026-12-16 close are for the session opening Thu 17 Dec 09:15",
+    "02:10:19  checked 307 KMI stocks as of 2026-12-16: {'fading': 171, 'no_setup': 123, 'running': 10, 'in_plan': 2, 'buy_plan': 1}",
+    "02:10:19  washout: 7 stocks miss exactly one check: DNCC, FIBLM, FTMM, LIVEN, OML, ORM, RPL",
+    "02:10:19  trend_hold: 70 stocks miss exactly one check: ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, BUXL, CNERGY, COLG, DAAG, DCR",
+    "02:10:28  dividend calendar: 17 meetings, 0 book closures ahead, 17 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-16T18:38:57+05:00",
    "state": "after_close",
    "as_of": "2026-12-16",
@@ -843,23 +860,6 @@
     "16:42:12  Firebase push sent to 4 phones: FPRM: Trend hold (weeks)",
     "16:42:13  Firebase push sent to 4 phones: ORM: Trend hold (weeks)",
     "16:42:18  dividend calendar: 21 meetings, 0 book closures ahead, 79 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-25T03:17:45+05:00",
-   "state": "before_final",
-   "as_of": "2026-11-24",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "03:17:45  run started Wednesday 2026-11-25 03:17 PKT; market state: before_final",
-    "03:17:45  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "03:29:49  prices updated for 313 stocks, 0 failed",
-    "03:29:51  plans from the 2026-11-24 close are for the session opening Wed 25 Nov 09:15",
-    "03:29:52  checked 307 KMI stocks as of 2026-11-24: {'no_setup': 239, 'fading': 45, 'running': 16, 'buy_plan': 5, 'in_plan': 2}",
-    "03:29:52  washout: 4 stocks miss exactly one check: MACTER, PIM, SINDM, STML",
-    "03:29:52  trend_hold: 62 stocks miss exactly one check: ABOT, ACPL, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CNERGY, COLG, DAAG",
-    "03:30:03  dividend calendar: 21 meetings, 0 book closures ahead, 79 recent payouts"
    ]
   }
  ]
