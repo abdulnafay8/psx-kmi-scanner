@@ -271,10 +271,10 @@
    "fill_price": 62.99,
    "stop_price": 53.54,
    "target_price": null,
-   "days_held": 36,
+   "days_held": 37,
    "state": "open",
-   "last_price": 57.37,
-   "pkr_if_sold_now": -9269
+   "last_price": 56.95,
+   "pkr_if_sold_now": -9934
   }
  },
  {
@@ -563,10 +563,10 @@
    "fill_price": 57.99,
    "stop_price": 49.29,
    "target_price": null,
-   "days_held": 27,
+   "days_held": 28,
    "state": "open",
-   "last_price": 58.38,
-   "pkr_if_sold_now": 308
+   "last_price": 58.11,
+   "pkr_if_sold_now": -156
   }
  },
  {
@@ -617,10 +617,10 @@
    "fill_price": 7.13,
    "stop_price": 6.06,
    "target_price": null,
-   "days_held": 27,
+   "days_held": 28,
    "state": "open",
-   "last_price": 6.52,
-   "pkr_if_sold_now": -10186
+   "last_price": 6.37,
+   "pkr_if_sold_now": -12289
   }
  },
  {
@@ -727,10 +727,12 @@
    "fill_price": 9.1,
    "stop_price": 7.73,
    "target_price": null,
-   "days_held": 22,
-   "state": "open",
-   "last_price": 7.85,
-   "pkr_if_sold_now": -15017
+   "days_held": 23,
+   "state": "closed",
+   "exit_date": "2026-12-17",
+   "exit_price": 7.73,
+   "exit_reason": "stop",
+   "pkr": -16280
   }
  },
  {
@@ -781,10 +783,10 @@
    "fill_price": 27.7,
    "stop_price": 23.54,
    "target_price": null,
-   "days_held": 21,
+   "days_held": 22,
    "state": "open",
-   "last_price": 27.51,
-   "pkr_if_sold_now": -1119
+   "last_price": 25.73,
+   "pkr_if_sold_now": -7544
   }
  },
  {
@@ -807,10 +809,10 @@
    "fill_price": 100.31,
    "stop_price": 85.26,
    "target_price": null,
-   "days_held": 21,
+   "days_held": 22,
    "state": "open",
-   "last_price": 265.84,
-   "pkr_if_sold_now": 164356
+   "last_price": 292.42,
+   "pkr_if_sold_now": 190806
   }
  },
  {
@@ -833,10 +835,10 @@
    "fill_price": 467.7,
    "stop_price": 397.54,
    "target_price": null,
-   "days_held": 21,
+   "days_held": 22,
    "state": "open",
-   "last_price": 461.0,
-   "pkr_if_sold_now": -1793
+   "last_price": 460.64,
+   "pkr_if_sold_now": -1870
   }
  },
  {
@@ -963,10 +965,10 @@
    "fill_price": 35.01,
    "stop_price": 29.76,
    "target_price": null,
-   "days_held": 15,
+   "days_held": 16,
    "state": "open",
-   "last_price": 32.04,
-   "pkr_if_sold_now": -8837
+   "last_price": 31.51,
+   "pkr_if_sold_now": -10351
   }
  },
  {
@@ -1017,10 +1019,10 @@
    "fill_price": 107.5,
    "stop_price": 91.38,
    "target_price": null,
-   "days_held": 15,
+   "days_held": 16,
    "state": "open",
-   "last_price": 102.03,
-   "pkr_if_sold_now": -5442
+   "last_price": 100.66,
+   "pkr_if_sold_now": -6714
   }
  },
  {
@@ -1099,10 +1101,12 @@
    "fill_price": 20.08,
    "stop_price": 17.07,
    "target_price": null,
-   "days_held": 14,
-   "state": "open",
-   "last_price": 17.33,
-   "pkr_if_sold_now": -14285
+   "days_held": 15,
+   "state": "closed",
+   "exit_date": "2026-12-17",
+   "exit_price": 16.55,
+   "exit_reason": "stop",
+   "pkr": -18169
   }
  },
  {
@@ -1125,10 +1129,10 @@
    "fill_price": 14.05,
    "stop_price": 11.94,
    "target_price": null,
-   "days_held": 14,
+   "days_held": 15,
    "state": "open",
-   "last_price": 12.95,
-   "pkr_if_sold_now": -8665
+   "last_price": 12.35,
+   "pkr_if_sold_now": -12935
   }
  },
  {
@@ -1151,10 +1155,10 @@
    "fill_price": 151.0,
    "stop_price": 128.35,
    "target_price": null,
-   "days_held": 13,
+   "days_held": 14,
    "state": "open",
-   "last_price": 150.55,
-   "pkr_if_sold_now": -660
+   "last_price": 147.91,
+   "pkr_if_sold_now": -2406
   }
  },
  {
@@ -1233,10 +1237,10 @@
    "fill_price": 22.5,
    "stop_price": 19.12,
    "target_price": null,
-   "days_held": 10,
+   "days_held": 11,
    "state": "open",
-   "last_price": 24.7,
-   "pkr_if_sold_now": 9248
+   "last_price": 24.31,
+   "pkr_if_sold_now": 7515
   }
  },
  {
@@ -1315,10 +1319,10 @@
    "fill_price": 1024.5,
    "stop_price": 870.82,
    "target_price": null,
-   "days_held": 8,
+   "days_held": 9,
    "state": "open",
-   "last_price": 1054.68,
-   "pkr_if_sold_now": 2577
+   "last_price": 1051.57,
+   "pkr_if_sold_now": 2274
   }
  },
  {
@@ -1341,10 +1345,10 @@
    "fill_price": 88.4,
    "stop_price": 75.14,
    "target_price": null,
-   "days_held": 6,
+   "days_held": 7,
    "state": "open",
-   "last_price": 120.37,
-   "pkr_if_sold_now": 35737
+   "last_price": 108.58,
+   "pkr_if_sold_now": 22424
   }
  },
  {
@@ -1395,10 +1399,10 @@
    "fill_price": 186.3,
    "stop_price": 163.94,
    "target_price": 204.93,
-   "days_held": 4,
+   "days_held": 5,
    "state": "open",
-   "last_price": 190.18,
-   "pkr_if_sold_now": 1717
+   "last_price": 185.0,
+   "pkr_if_sold_now": -1059
   }
  },
  {
@@ -1449,10 +1453,10 @@
    "fill_price": 1270.0,
    "stop_price": 1079.5,
    "target_price": null,
-   "days_held": 3,
+   "days_held": 4,
    "state": "open",
-   "last_price": 1295.17,
-   "pkr_if_sold_now": 1615
+   "last_price": 1287.95,
+   "pkr_if_sold_now": 1048
   }
  },
  {
@@ -1475,10 +1479,10 @@
    "fill_price": 220.5,
    "stop_price": 187.42,
    "target_price": null,
-   "days_held": 2,
+   "days_held": 3,
    "state": "open",
-   "last_price": 208.53,
-   "pkr_if_sold_now": -5782
+   "last_price": 208.6,
+   "pkr_if_sold_now": -5750
   }
  },
  {
@@ -1501,10 +1505,10 @@
    "fill_price": 433.0,
    "stop_price": 368.05,
    "target_price": null,
-   "days_held": 1,
+   "days_held": 2,
    "state": "open",
-   "last_price": 432.02,
-   "pkr_if_sold_now": -589
+   "last_price": 424.23,
+   "pkr_if_sold_now": -2385
   }
  },
  {
@@ -1549,6 +1553,32 @@
   "stop_pct": 0.12,
   "target_pct": 0.1,
   "max_hold_days": 15,
+  "kmi_list_date": "2026-10-21",
+  "result": {
+   "fill_date": "2026-12-17",
+   "fill_price": 16.55,
+   "stop_price": 14.56,
+   "target_price": 18.21,
+   "days_held": 0,
+   "state": "open",
+   "last_price": 15.6,
+   "pkr_if_sold_now": -6453
+  }
+ },
+ {
+  "id": "2026-12-17-ADAMS-trend_hold",
+  "created_at": "2026-12-17T22:52:12+05:00",
+  "signal_date": "2026-12-17",
+  "symbol": "ADAMS",
+  "setup": "trend_hold",
+  "setup_label": "Trend hold (weeks)",
+  "close_at_signal": 93.93,
+  "order": "Buy at the opening price",
+  "order_type": "open",
+  "order_price": null,
+  "stop_pct": 0.15,
+  "target_pct": null,
+  "max_hold_days": 60,
   "kmi_list_date": "2026-10-21",
   "result": {
    "state": "waiting",
