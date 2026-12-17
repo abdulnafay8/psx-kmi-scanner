@@ -1,6 +1,24 @@
 {
  "runs": [
   {
+   "at": "2026-12-17T13:42:21+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-16",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "13:42:21  run started Thursday 2026-12-17 13:42 PKT; market state: before_final",
+    "13:42:21  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "13:56:44  prices updated for 313 stocks, 0 failed",
+    "14:03:33  dividend payout list refreshed",
+    "14:03:37  no new alerts: the last final candle is 2026-12-16 and the next session opened at Thu 17 Dec 09:15; today's candle isn't final until after the close",
+    "14:03:37  checked 307 KMI stocks as of 2026-12-16: {'fading': 171, 'no_setup': 123, 'running': 10, 'in_plan': 2, 'buy_plan': 1}",
+    "14:03:37  washout: 7 stocks miss exactly one check: DNCC, FIBLM, FTMM, LIVEN, OML, ORM, RPL",
+    "14:03:37  trend_hold: 70 stocks miss exactly one check: ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, BUXL, CNERGY, COLG, DAAG, DCR",
+    "14:03:48  dividend calendar: 17 meetings, 0 book closures ahead, 17 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-17T01:58:45+05:00",
    "state": "before_final",
    "as_of": "2026-12-16",
@@ -837,29 +855,6 @@
     "02:44:29  washout: 4 stocks miss exactly one check: ANTM, MACTER, PIM, SINDM",
     "02:44:29  trend_hold: 62 stocks miss exactly one check: ABOT, ACPL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CNERGY, DAAG",
     "02:44:38  dividend calendar: 21 meetings, 0 book closures ahead, 79 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-25T16:33:47+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-25",
-   "new_alerts": 3,
-   "fetch_failed": 0,
-   "log": [
-    "16:33:47  run started Wednesday 2026-11-25 16:33 PKT; market state: after_close",
-    "16:42:04  prices updated for 313 stocks, 0 failed",
-    "16:42:06  plans from the 2026-11-25 close are for the session opening Thu 26 Nov 09:15",
-    "16:42:06  NEW ALERT FIBLM trend_hold: Buy at the opening price",
-    "16:42:06  NEW ALERT FPRM trend_hold: Buy at the opening price",
-    "16:42:06  NEW ALERT ORM trend_hold: Buy at the opening price",
-    "16:42:06  checked 307 KMI stocks as of 2026-11-25: {'no_setup': 231, 'fading': 50, 'running': 17, 'in_plan': 6, 'buy_plan': 3}",
-    "16:42:06  washout: 4 stocks miss exactly one check: ANTM, MACTER, PIM, SINDM",
-    "16:42:06  trend_hold: 62 stocks miss exactly one check: ABOT, ACPL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CNERGY, DAAG",
-    "16:42:09  Firebase: 5 phones registered for alerts",
-    "16:42:11  Firebase push sent to 4 phones: FIBLM: Trend hold (weeks) (1 dead phone codes removed)",
-    "16:42:12  Firebase push sent to 4 phones: FPRM: Trend hold (weeks)",
-    "16:42:13  Firebase push sent to 4 phones: ORM: Trend hold (weeks)",
-    "16:42:18  dividend calendar: 21 meetings, 0 book closures ahead, 79 recent payouts"
    ]
   }
  ]
