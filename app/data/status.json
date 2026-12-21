@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T01:59:55+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-21",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "01:59:55  run started Tuesday 2026-12-22 01:59 PKT; market state: before_final",
+    "01:59:55  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "02:14:51  prices updated for 313 stocks, 0 failed",
+    "02:14:52  plans from the 2026-12-21 close are for the session opening Tue 22 Dec 09:15",
+    "02:14:53  checked 307 KMI stocks as of 2026-12-21: {'fading': 207, 'no_setup': 90, 'running': 8, 'buy_plan': 1, 'in_plan': 1}",
+    "02:14:53  washout: 7 stocks miss exactly one check: ARCTM, FANM, GHNI, MWMP, RPL, SUHJ, TPLRF1",
+    "02:14:53  trend_hold: 68 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, BUXL, CNERGY, COLG, DCR",
+    "02:15:01  dividend calendar: 20 meetings, 0 book closures ahead, 12 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-21T14:22:50+05:00",
    "state": "before_final",
    "as_of": "2026-12-18",
@@ -839,21 +856,6 @@
     "17:10:31  Firebase: 4 phones registered for alerts",
     "17:10:31  Firebase push sent to 4 phones: GOC: Washout dip in a hot stock",
     "17:10:39  dividend calendar: 14 meetings, 0 book closures ahead, 72 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-28T02:02:11+05:00",
-   "state": "weekend",
-   "as_of": "2026-11-26",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "02:02:11  run started Saturday 2026-11-28 02:02 PKT; market state: weekend",
-    "02:02:11  weekend: PSX is closed, nothing new to fetch",
-    "02:02:13  no new alerts: the last final candle is 2026-11-26 and the next session opened at Fri 27 Nov 09:15; no candle for today: PSX holiday, or data not published yet",
-    "02:02:13  checked 307 KMI stocks as of 2026-11-26: {'no_setup': 233, 'fading': 45, 'running': 20, 'in_plan': 8, 'buy_plan': 1}",
-    "02:02:13  washout: 4 stocks miss exactly one check: MACTER, PIM, SINDM, STML",
-    "02:02:13  trend_hold: 66 stocks miss exactly one check: ABOT, ACPL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CCM, CNERGY"
    ]
   }
  ]
