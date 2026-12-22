@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T14:20:39+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-21",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "14:20:39  run started Tuesday 2026-12-22 14:20 PKT; market state: before_final",
+    "14:20:39  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "14:32:04  prices updated for 313 stocks, 0 failed",
+    "14:32:06  no new alerts: the last final candle is 2026-12-21 and the next session opened at Tue 22 Dec 09:15; today's candle isn't final until after the close",
+    "14:32:06  checked 307 KMI stocks as of 2026-12-21: {'fading': 207, 'no_setup': 90, 'running': 8, 'buy_plan': 1, 'in_plan': 1}",
+    "14:32:06  washout: 7 stocks miss exactly one check: ARCTM, FANM, GHNI, MWMP, RPL, SUHJ, TPLRF1",
+    "14:32:06  trend_hold: 68 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, BUXL, CNERGY, COLG, DCR",
+    "14:32:15  dividend calendar: 21 meetings, 0 book closures ahead, 12 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-22T01:59:55+05:00",
    "state": "before_final",
    "as_of": "2026-12-21",
@@ -837,25 +854,6 @@
     "06:54:58  washout: 4 stocks miss exactly one check: MACTER, PIM, STML, SZTM",
     "06:54:58  trend_hold: 69 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CNERGY",
     "06:55:04  dividend calendar: 13 meetings, 0 book closures ahead, 71 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-11-30T17:01:57+05:00",
-   "state": "after_close",
-   "as_of": "2026-11-30",
-   "new_alerts": 1,
-   "fetch_failed": 0,
-   "log": [
-    "17:01:57  run started Monday 2026-11-30 17:01 PKT; market state: after_close",
-    "17:10:26  prices updated for 313 stocks, 0 failed",
-    "17:10:28  plans from the 2026-11-30 close are for the session opening Tue 01 Dec 09:15",
-    "17:10:28  NEW ALERT GOC washout: Limit buy at Rs 177.91",
-    "17:10:28  checked 307 KMI stocks as of 2026-11-30: {'no_setup': 240, 'fading': 42, 'running': 19, 'in_plan': 5, 'buy_plan': 1}",
-    "17:10:28  washout: 4 stocks miss exactly one check: MACTER, PIM, STML, SZTM",
-    "17:10:28  trend_hold: 69 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CNERGY",
-    "17:10:31  Firebase: 4 phones registered for alerts",
-    "17:10:31  Firebase push sent to 4 phones: GOC: Washout dip in a hot stock",
-    "17:10:39  dividend calendar: 14 meetings, 0 book closures ahead, 72 recent payouts"
    ]
   }
  ]
