@@ -1,6 +1,25 @@
 {
  "runs": [
   {
+   "at": "2026-12-23T23:55:38+05:00",
+   "state": "after_close",
+   "as_of": "2026-12-23",
+   "new_alerts": 1,
+   "fetch_failed": 0,
+   "log": [
+    "23:55:38  run started Wednesday 2026-12-23 23:55 PKT; market state: after_close",
+    "00:10:04  prices updated for 313 stocks, 0 failed",
+    "00:10:07  plans from the 2026-12-23 close are for the session opening Thu 24 Dec 09:15",
+    "00:10:07  NEW ALERT FPRM washout: Limit buy at Rs 16.78",
+    "00:10:07  checked 307 KMI stocks as of 2026-12-23: {'fading': 214, 'no_setup': 77, 'running': 15, 'buy_plan': 1}",
+    "00:10:07  washout: 3 stocks miss exactly one check: ARCTM, MWMP, SUHJ",
+    "00:10:07  trend_hold: 65 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DCR",
+    "00:10:09  Firebase: 4 phones registered for alerts",
+    "00:10:10  Firebase push sent to 4 phones: FPRM: Washout dip in a hot stock",
+    "00:10:20  dividend calendar: 18 meetings, 0 book closures ahead, 10 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-23T13:58:15+05:00",
    "state": "before_final",
    "as_of": "2026-12-22",
@@ -1143,23 +1162,6 @@
     "06:09:13  washout: 3 stocks miss exactly one check: DADX, MACTER, PIM",
     "06:09:13  trend_hold: 82 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CFL",
     "06:09:23  dividend calendar: 15 meetings, 0 book closures ahead, 70 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-02T15:41:00+05:00",
-   "state": "before_final",
-   "as_of": "2026-12-01",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "15:41:00  run started Wednesday 2026-12-02 15:41 PKT; market state: before_final",
-    "15:41:00  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "15:51:41  prices updated for 313 stocks, 0 failed",
-    "15:51:45  no new alerts: the last final candle is 2026-12-01 and the next session opened at Wed 02 Dec 09:15; today's candle isn't final until after the close",
-    "15:51:45  checked 307 KMI stocks as of 2026-12-01: {'no_setup': 237, 'fading': 46, 'running': 18, 'buy_plan': 4, 'in_plan': 2}",
-    "15:51:45  washout: 3 stocks miss exactly one check: MACTER, PIM, SZTM",
-    "15:51:45  trend_hold: 68 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CFL",
-    "15:51:56  dividend calendar: 15 meetings, 0 book closures ahead, 70 recent payouts"
    ]
   }
  ]
