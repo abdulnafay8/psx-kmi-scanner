@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "at": "2026-12-25T23:38:24+05:00",
+   "state": "after_close",
+   "as_of": "2026-12-24",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "23:38:24  run started Friday 2026-12-25 23:38 PKT; market state: after_close",
+    "23:52:38  prices updated for 313 stocks, 0 failed",
+    "23:52:41  no new alerts: the last final candle is 2026-12-24 and the next session opened at Fri 25 Dec 09:15; no candle for today: PSX holiday, or data not published yet",
+    "23:52:41  checked 307 KMI stocks as of 2026-12-24: {'fading': 212, 'no_setup': 78, 'running': 16, 'in_plan': 1}",
+    "23:52:41  washout: 3 stocks miss exactly one check: ARCTM, MWMP, SUHJ",
+    "23:52:41  trend_hold: 61 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DCR",
+    "23:52:50  dividend calendar: 19 meetings, 0 book closures ahead, 10 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-25T14:18:52+05:00",
    "state": "before_final",
    "as_of": "2026-12-24",
@@ -1144,21 +1160,6 @@
     "17:02:22  Firebase: 4 phones registered for alerts",
     "17:02:24  Firebase push sent to 3 phones: BCL: Trend hold (weeks) (1 dead phone codes removed)",
     "17:02:32  dividend calendar: 16 meetings, 0 book closures ahead, 59 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-05T01:40:16+05:00",
-   "state": "weekend",
-   "as_of": "2026-12-03",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "01:40:16  run started Saturday 2026-12-05 01:40 PKT; market state: weekend",
-    "01:40:16  weekend: PSX is closed, nothing new to fetch",
-    "01:40:20  no new alerts: the last final candle is 2026-12-03 and the next session opened at Fri 04 Dec 09:15; no candle for today: PSX holiday, or data not published yet",
-    "01:40:20  checked 307 KMI stocks as of 2026-12-03: {'no_setup': 242, 'fading': 47, 'running': 13, 'in_plan': 4, 'buy_plan': 1}",
-    "01:40:20  washout: 4 stocks miss exactly one check: LEUL, MACTER, PIM, SITC",
-    "01:40:20  trend_hold: 71 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CHAS, CNERGY"
    ]
   }
  ]
