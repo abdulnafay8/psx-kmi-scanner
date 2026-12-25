@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-25T14:18:52+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-24",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "14:18:52  run started Friday 2026-12-25 14:18 PKT; market state: before_final",
+    "14:18:52  before 17:00: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "14:30:02  prices updated for 313 stocks, 0 failed",
+    "14:30:03  no new alerts: the last final candle is 2026-12-24 and the next session opened at Fri 25 Dec 09:15; today's candle isn't final until after the close",
+    "14:30:03  checked 307 KMI stocks as of 2026-12-24: {'fading': 212, 'no_setup': 78, 'running': 16, 'in_plan': 1}",
+    "14:30:03  washout: 3 stocks miss exactly one check: ARCTM, MWMP, SUHJ",
+    "14:30:03  trend_hold: 61 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DCR",
+    "14:30:11  dividend calendar: 19 meetings, 0 book closures ahead, 10 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-24T23:37:49+05:00",
    "state": "after_close",
    "as_of": "2026-12-24",
@@ -1142,23 +1159,6 @@
     "01:40:20  checked 307 KMI stocks as of 2026-12-03: {'no_setup': 242, 'fading': 47, 'running': 13, 'in_plan': 4, 'buy_plan': 1}",
     "01:40:20  washout: 4 stocks miss exactly one check: LEUL, MACTER, PIM, SITC",
     "01:40:20  trend_hold: 71 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CHAS, CNERGY"
-   ]
-  },
-  {
-   "at": "2026-12-04T08:26:27+05:00",
-   "state": "before_final",
-   "as_of": "2026-12-03",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "08:26:27  run started Friday 2026-12-04 08:26 PKT; market state: before_final",
-    "08:26:27  before 17:00: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "08:36:11  prices updated for 313 stocks, 0 failed",
-    "08:36:14  plans from the 2026-12-03 close are for the session opening Fri 04 Dec 09:15",
-    "08:36:15  checked 307 KMI stocks as of 2026-12-03: {'no_setup': 242, 'fading': 47, 'running': 13, 'in_plan': 4, 'buy_plan': 1}",
-    "08:36:15  washout: 4 stocks miss exactly one check: LEUL, MACTER, PIM, SITC",
-    "08:36:15  trend_hold: 71 stocks miss exactly one check: ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BCL, BERG, BPL, BUXL, CHAS, CNERGY",
-    "08:36:24  dividend calendar: 15 meetings, 0 book closures ahead, 68 recent payouts"
    ]
   }
  ]
