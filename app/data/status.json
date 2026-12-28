@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-28T15:06:13+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-24",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "15:06:13  run started Monday 2026-12-28 15:06 PKT; market state: before_final",
+    "15:06:13  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "15:21:24  prices updated for 313 stocks, 0 failed",
+    "15:21:26  no new alerts: the last final candle is 2026-12-24 and the next session opened at Fri 25 Dec 09:15; today's candle isn't final until after the close",
+    "15:21:26  checked 307 KMI stocks as of 2026-12-24: {'fading': 212, 'no_setup': 78, 'running': 16, 'in_plan': 1}",
+    "15:21:26  washout: 3 stocks miss exactly one check: ARCTM, MWMP, SUHJ",
+    "15:21:26  trend_hold: 61 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, ATRL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DCR",
+    "15:21:33  dividend calendar: 18 meetings, 0 book closures ahead, 3 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-25T23:38:24+05:00",
    "state": "after_close",
    "as_of": "2026-12-24",
@@ -1141,25 +1158,6 @@
     "06:57:01  washout: 4 stocks miss exactly one check: PIM, SITC, STML, SZTM",
     "06:57:01  trend_hold: 74 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CHAS, CNERGY",
     "06:57:10  dividend calendar: 15 meetings, 0 book closures ahead, 56 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-07T16:54:02+05:00",
-   "state": "after_close",
-   "as_of": "2026-12-07",
-   "new_alerts": 1,
-   "fetch_failed": 0,
-   "log": [
-    "16:54:02  run started Monday 2026-12-07 16:54 PKT; market state: after_close",
-    "17:02:17  prices updated for 313 stocks, 0 failed",
-    "17:02:20  plans from the 2026-12-07 close are for the session opening Tue 08 Dec 09:15",
-    "17:02:20  NEW ALERT BCL trend_hold: Buy at the opening price",
-    "17:02:20  checked 307 KMI stocks as of 2026-12-07: {'no_setup': 225, 'fading': 68, 'running': 10, 'in_plan': 3, 'buy_plan': 1}",
-    "17:02:20  washout: 4 stocks miss exactly one check: PIM, SITC, STML, SZTM",
-    "17:02:20  trend_hold: 74 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CHAS, CNERGY",
-    "17:02:22  Firebase: 4 phones registered for alerts",
-    "17:02:24  Firebase push sent to 3 phones: BCL: Trend hold (weeks) (1 dead phone codes removed)",
-    "17:02:32  dividend calendar: 16 meetings, 0 book closures ahead, 59 recent payouts"
    ]
   }
  ]
