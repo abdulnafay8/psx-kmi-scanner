@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "at": "2026-12-29T03:17:33+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-28",
+   "new_alerts": 1,
+   "fetch_failed": 0,
+   "log": [
+    "03:17:33  run started Tuesday 2026-12-29 03:17 PKT; market state: before_final",
+    "03:17:33  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "03:28:48  prices updated for 313 stocks, 0 failed",
+    "03:28:50  plans from the 2026-12-28 close are for the session opening Tue 29 Dec 09:15",
+    "03:28:50  NEW ALERT BCL washout: Limit buy at Rs 88.47",
+    "03:28:50  checked 307 KMI stocks as of 2026-12-28: {'fading': 220, 'no_setup': 72, 'running': 13, 'buy_plan': 1, 'in_plan': 1}",
+    "03:28:50  washout: 3 stocks miss exactly one check: ARCTM, MWMP, SUHJ",
+    "03:28:50  trend_hold: 59 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DCR, DGKC",
+    "03:28:52  Firebase: 4 phones registered for alerts",
+    "03:28:55  Firebase push sent to 2 phones: BCL: Washout dip in a hot stock (2 dead phone codes removed)",
+    "03:29:02  dividend calendar: 17 meetings, 0 book closures ahead, 3 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-28T15:06:13+05:00",
    "state": "before_final",
    "as_of": "2026-12-24",
@@ -1141,23 +1161,6 @@
     "18:45:07  washout: 4 stocks miss exactly one check: LEUL, PIM, STML, SZTM",
     "18:45:07  trend_hold: 72 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CHAS",
     "18:45:19  dividend calendar: 16 meetings, 0 book closures ahead, 56 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-08T06:48:03+05:00",
-   "state": "before_final",
-   "as_of": "2026-12-07",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "06:48:03  run started Tuesday 2026-12-08 06:48 PKT; market state: before_final",
-    "06:48:03  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
-    "06:56:58  prices updated for 313 stocks, 0 failed",
-    "06:57:00  plans from the 2026-12-07 close are for the session opening Tue 08 Dec 09:15",
-    "06:57:01  checked 307 KMI stocks as of 2026-12-07: {'no_setup': 225, 'fading': 68, 'running': 10, 'in_plan': 3, 'buy_plan': 1}",
-    "06:57:01  washout: 4 stocks miss exactly one check: PIM, SITC, STML, SZTM",
-    "06:57:01  trend_hold: 74 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BPL, BUXL, CHAS, CNERGY",
-    "06:57:10  dividend calendar: 15 meetings, 0 book closures ahead, 56 recent payouts"
    ]
   }
  ]
