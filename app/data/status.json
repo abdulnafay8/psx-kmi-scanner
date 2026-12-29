@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-29T14:51:00+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-28",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "14:51:00  run started Tuesday 2026-12-29 14:51 PKT; market state: before_final",
+    "14:51:00  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "15:06:08  prices updated for 313 stocks, 0 failed",
+    "15:06:10  no new alerts: the last final candle is 2026-12-28 and the next session opened at Tue 29 Dec 09:15; today's candle isn't final until after the close",
+    "15:06:10  checked 307 KMI stocks as of 2026-12-28: {'fading': 220, 'no_setup': 72, 'running': 13, 'buy_plan': 1, 'in_plan': 1}",
+    "15:06:10  washout: 3 stocks miss exactly one check: ARCTM, MWMP, SUHJ",
+    "15:06:10  trend_hold: 59 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DCR, DGKC",
+    "15:06:17  dividend calendar: 17 meetings, 0 book closures ahead, 3 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-29T03:17:33+05:00",
    "state": "before_final",
    "as_of": "2026-12-28",
@@ -1145,22 +1162,6 @@
     "04:37:38  washout: 4 stocks miss exactly one check: LEUL, PIM, STML, SZTM",
     "04:37:38  trend_hold: 72 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CHAS",
     "04:37:47  dividend calendar: 16 meetings, 0 book closures ahead, 55 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-08T18:32:35+05:00",
-   "state": "after_close",
-   "as_of": "2026-12-08",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "18:32:35  run started Tuesday 2026-12-08 18:32 PKT; market state: after_close",
-    "18:45:05  prices updated for 313 stocks, 0 failed",
-    "18:45:07  plans from the 2026-12-08 close are for the session opening Wed 09 Dec 09:15",
-    "18:45:07  checked 307 KMI stocks as of 2026-12-08: {'no_setup': 195, 'fading': 97, 'running': 11, 'in_plan': 2, 'buy_plan': 2}",
-    "18:45:07  washout: 4 stocks miss exactly one check: LEUL, PIM, STML, SZTM",
-    "18:45:07  trend_hold: 72 stocks miss exactly one check: ABOT, ACPL, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CHAS",
-    "18:45:19  dividend calendar: 16 meetings, 0 book closures ahead, 56 recent payouts"
    ]
   }
  ]
