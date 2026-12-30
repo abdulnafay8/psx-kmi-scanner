@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2026-12-30T14:41:28+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-29",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "14:41:28  run started Wednesday 2026-12-30 14:41 PKT; market state: before_final",
+    "14:41:28  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "14:52:40  prices updated for 313 stocks, 0 failed",
+    "14:52:42  no new alerts: the last final candle is 2026-12-29 and the next session opened at Wed 30 Dec 09:15; today's candle isn't final until after the close",
+    "14:52:42  checked 307 KMI stocks as of 2026-12-29: {'fading': 224, 'no_setup': 72, 'running': 9, 'in_plan': 2}",
+    "14:52:42  washout: 4 stocks miss exactly one check: ARCTM, MWMP, NATM, SUHJ",
+    "14:52:42  trend_hold: 56 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, BCL, BFMOD, BPL, CNERGY, COLG, DAAG, DADX, DCR",
+    "14:52:48  dividend calendar: 17 meetings, 0 book closures ahead, 3 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-30T00:51:31+05:00",
    "state": "before_final",
    "as_of": "2026-12-28",
@@ -1454,29 +1471,6 @@
     "08:05:21  washout: 4 stocks miss exactly one check: DNCC, PIM, STML, SZTM",
     "08:05:21  trend_hold: 74 stocks miss exactly one check: ABOT, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CFL, CHAS",
     "08:05:29  dividend calendar: 19 meetings, 0 book closures ahead, 52 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-09T20:14:27+05:00",
-   "state": "after_close",
-   "as_of": "2026-12-09",
-   "new_alerts": 3,
-   "fetch_failed": 0,
-   "log": [
-    "20:14:27  run started Wednesday 2026-12-09 20:14 PKT; market state: after_close",
-    "20:23:49  prices updated for 313 stocks, 0 failed",
-    "20:23:51  plans from the 2026-12-09 close are for the session opening Thu 10 Dec 09:15",
-    "20:23:51  NEW ALERT FEM trend_hold: Buy at the opening price",
-    "20:23:51  NEW ALERT GOC washout: Limit buy at Rs 186.30",
-    "20:23:51  NEW ALERT OML washout: Limit buy at Rs 125.33",
-    "20:23:51  checked 307 KMI stocks as of 2026-12-09: {'no_setup': 184, 'fading': 109, 'running': 10, 'buy_plan': 3, 'in_plan': 1}",
-    "20:23:51  washout: 4 stocks miss exactly one check: DNCC, PIM, STML, SZTM",
-    "20:23:51  trend_hold: 74 stocks miss exactly one check: ABOT, AGTL, ARCTM, ASL, ASTM, ATRL, BERG, BFMOD, BPL, BUXL, CFL, CHAS",
-    "20:23:53  Firebase: 3 phones registered for alerts",
-    "20:23:54  Firebase push sent to 3 phones: FEM: Trend hold (weeks)",
-    "20:23:55  Firebase push sent to 3 phones: GOC: Washout dip in a hot stock",
-    "20:23:55  Firebase push sent to 3 phones: OML: Washout dip in a hot stock",
-    "20:24:06  dividend calendar: 17 meetings, 0 book closures ahead, 55 recent payouts"
    ]
   }
  ]
