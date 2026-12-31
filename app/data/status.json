@@ -1,6 +1,24 @@
 {
  "runs": [
   {
+   "at": "2026-12-31T14:42:59+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-30",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "14:42:59  run started Thursday 2026-12-31 14:42 PKT; market state: before_final",
+    "14:42:59  before 16:15: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "14:57:11  prices updated for 313 stocks, 0 failed",
+    "15:04:03  dividend payout list refreshed",
+    "15:04:04  no new alerts: the last final candle is 2026-12-30 and the next session opened at Thu 31 Dec 09:15; today's candle isn't final until after the close",
+    "15:04:04  checked 307 KMI stocks as of 2026-12-30: {'fading': 224, 'no_setup': 73, 'running': 7, 'in_plan': 2, 'buy_plan': 1}",
+    "15:04:04  washout: 2 stocks miss exactly one check: MACFL, NATM",
+    "15:04:04  trend_hold: 54 stocks miss exactly one check: ABOT, ADAMS, AGTL, ASL, BCL, BFMOD, BPL, CNERGY, COLG, DADX, DCR, DGKC",
+    "15:04:13  dividend calendar: 17 meetings, 1 book closures ahead, 3 recent payouts"
+   ]
+  },
+  {
    "at": "2026-12-31T00:22:01+05:00",
    "state": "before_final",
    "as_of": "2026-12-30",
@@ -1451,25 +1469,6 @@
     "10:56:32  washout: 4 stocks miss exactly one check: DNCC, OML, PIM, SZTM",
     "10:56:32  trend_hold: 75 stocks miss exactly one check: ABOT, AGTL, ARCTM, ASL, ATRL, BERG, BFMOD, BPL, BUXL, CFL, CHAS, CNERGY",
     "10:56:41  dividend calendar: 19 meetings, 0 book closures ahead, 49 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-10T22:12:23+05:00",
-   "state": "after_close",
-   "as_of": "2026-12-10",
-   "new_alerts": 1,
-   "fetch_failed": 0,
-   "log": [
-    "22:12:23  run started Thursday 2026-12-10 22:12 PKT; market state: after_close",
-    "22:25:04  prices updated for 313 stocks, 0 failed",
-    "22:25:07  plans from the 2026-12-10 close are for the session opening Fri 11 Dec 09:15",
-    "22:25:08  NEW ALERT COLG trend_hold: Buy at the opening price",
-    "22:25:08  checked 307 KMI stocks as of 2026-12-10: {'no_setup': 167, 'fading': 125, 'running': 12, 'in_plan': 2, 'buy_plan': 1}",
-    "22:25:08  washout: 4 stocks miss exactly one check: DNCC, OML, PIM, SZTM",
-    "22:25:08  trend_hold: 75 stocks miss exactly one check: ABOT, AGTL, ARCTM, ASL, ATRL, BERG, BFMOD, BPL, BUXL, CFL, CHAS, CNERGY",
-    "22:25:09  Firebase: 4 phones registered for alerts",
-    "22:25:10  Firebase push sent to 4 phones: COLG: Trend hold (weeks)",
-    "22:25:19  dividend calendar: 19 meetings, 0 book closures ahead, 52 recent payouts"
    ]
   }
  ]
