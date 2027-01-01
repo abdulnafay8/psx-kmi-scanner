@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "at": "2027-01-01T15:00:29+05:00",
+   "state": "before_final",
+   "as_of": "2026-12-31",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "15:00:29  run started Friday 2027-01-01 15:00 PKT; market state: before_final",
+    "15:00:29  before 17:00: today's candle isn't final yet, so it is not saved and no alerts are made",
+    "15:11:07  prices updated for 313 stocks, 0 failed",
+    "15:11:10  no new alerts: the last final candle is 2026-12-31 and the next session opened at Fri 01 Jan 09:15; today's candle isn't final until after the close",
+    "15:11:10  checked 307 KMI stocks as of 2026-12-31: {'fading': 213, 'no_setup': 86, 'running': 5, 'in_plan': 2, 'buy_plan': 1}",
+    "15:11:10  washout: 3 stocks miss exactly one check: MACFL, OML, ZAL",
+    "15:11:10  trend_hold: 58 stocks miss exactly one check: ABOT, ADAMS, AGTL, AHTM, ASL, BCL, BFMOD, BPL, CNERGY, COLG, DADX, DCR",
+    "15:11:13  dividend calendar: 18 meetings, 2 book closures ahead, 2 recent payouts"
+   ]
+  },
+  {
    "at": "2027-01-01T00:44:54+05:00",
    "state": "before_final",
    "as_of": "2026-12-31",
@@ -1453,25 +1470,6 @@
     "10:44:15  checked 307 KMI stocks as of 2026-12-11: {'no_setup': 151, 'fading': 138, 'running': 12, 'in_plan': 4, 'buy_plan': 2}",
     "10:44:15  washout: 4 stocks miss exactly one check: DNCC, FPRM, PIM, SZTM",
     "10:44:15  trend_hold: 69 stocks miss exactly one check: AGTL, ASL, ATRL, BERG, BPL, BUXL, CFL, CHAS, CNERGY, DAAG, DCR, DNCC"
-   ]
-  },
-  {
-   "at": "2026-12-11T23:30:52+05:00",
-   "state": "after_close",
-   "as_of": "2026-12-11",
-   "new_alerts": 1,
-   "fetch_failed": 0,
-   "log": [
-    "23:30:52  run started Friday 2026-12-11 23:30 PKT; market state: after_close",
-    "23:45:58  prices updated for 313 stocks, 0 failed",
-    "23:46:00  plans from the 2026-12-11 close are for the session opening Mon 14 Dec 09:15",
-    "23:46:00  NEW ALERT POML trend_hold: Buy at the opening price",
-    "23:46:00  checked 307 KMI stocks as of 2026-12-11: {'no_setup': 151, 'fading': 138, 'running': 12, 'in_plan': 4, 'buy_plan': 2}",
-    "23:46:00  washout: 4 stocks miss exactly one check: DNCC, FPRM, PIM, SZTM",
-    "23:46:00  trend_hold: 69 stocks miss exactly one check: AGTL, ASL, ATRL, BERG, BPL, BUXL, CFL, CHAS, CNERGY, DAAG, DCR, DNCC",
-    "23:46:03  Firebase: 4 phones registered for alerts",
-    "23:46:04  Firebase push sent to 4 phones: POML: Trend hold (weeks)",
-    "23:46:14  dividend calendar: 19 meetings, 0 book closures ahead, 49 recent payouts"
    ]
   }
  ]
