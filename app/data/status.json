@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "at": "2027-01-02T00:43:52+05:00",
+   "state": "weekend",
+   "as_of": "2026-12-31",
+   "new_alerts": 0,
+   "fetch_failed": 0,
+   "log": [
+    "00:43:52  run started Saturday 2027-01-02 00:43 PKT; market state: weekend",
+    "00:43:52  weekend: PSX is closed, nothing new to fetch",
+    "00:43:55  no new alerts: the last final candle is 2026-12-31 and the next session opened at Fri 01 Jan 09:15; no candle for today: PSX holiday, or data not published yet",
+    "00:43:55  checked 307 KMI stocks as of 2026-12-31: {'fading': 213, 'no_setup': 86, 'running': 5, 'in_plan': 2, 'buy_plan': 1}",
+    "00:43:55  washout: 3 stocks miss exactly one check: MACFL, OML, ZAL",
+    "00:43:55  trend_hold: 58 stocks miss exactly one check: ABOT, ADAMS, AGTL, AHTM, ASL, BCL, BFMOD, BPL, CNERGY, COLG, DADX, DCR"
+   ]
+  },
+  {
    "at": "2027-01-01T15:00:29+05:00",
    "state": "before_final",
    "as_of": "2026-12-31",
@@ -1455,21 +1470,6 @@
     "23:04:58  Firebase push sent to 4 phones: AGTL: Trend hold (weeks)",
     "23:04:59  Firebase push sent to 4 phones: OML: Washout dip in a hot stock",
     "23:05:08  dividend calendar: 20 meetings, 0 book closures ahead, 19 recent payouts"
-   ]
-  },
-  {
-   "at": "2026-12-12T10:44:13+05:00",
-   "state": "weekend",
-   "as_of": "2026-12-11",
-   "new_alerts": 0,
-   "fetch_failed": 0,
-   "log": [
-    "10:44:13  run started Saturday 2026-12-12 10:44 PKT; market state: weekend",
-    "10:44:13  weekend: PSX is closed, nothing new to fetch",
-    "10:44:15  plans from the 2026-12-11 close are for the session opening Mon 14 Dec 09:15",
-    "10:44:15  checked 307 KMI stocks as of 2026-12-11: {'no_setup': 151, 'fading': 138, 'running': 12, 'in_plan': 4, 'buy_plan': 2}",
-    "10:44:15  washout: 4 stocks miss exactly one check: DNCC, FPRM, PIM, SZTM",
-    "10:44:15  trend_hold: 69 stocks miss exactly one check: AGTL, ASL, ATRL, BERG, BPL, BUXL, CFL, CHAS, CNERGY, DAAG, DCR, DNCC"
    ]
   }
  ]
